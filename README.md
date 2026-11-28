@@ -1,4 +1,4 @@
-## FinancialMarketsProjec
+## Financial Markets Project
  ## Project Overview
 
 This project focuses on the selection, analysis, and management of a portfolio of 10 Tunisian stocks. It combines fundamental analysis, risk assessment, and technical analysis to support investment decisions.

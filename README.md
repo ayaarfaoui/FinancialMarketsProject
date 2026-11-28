@@ -53,7 +53,7 @@ This project focuses on the selection, analysis, and management of a portfolio o
 
  ## Contributors
 
-**Eya Arfaoui**
+**Aya Arfaoui**
 
 **Malek Lassoued**
 
